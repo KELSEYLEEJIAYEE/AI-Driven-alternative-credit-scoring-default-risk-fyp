@@ -20,3 +20,5 @@ An end-to-end machine learning and deep learning framework designed to predict c
 ## 📊 Key Results
 - **Champion Model:** **LightGBM** achieved the highest generalization performance with a **76.61% Test AUC-ROC**.
 - Delivered actionable risk factor explanations and real-time default probability scoring via Streamlit.
+
+Author: Lee Jia Yee | LinkedIn: www.linkedin.com/in/leejiayee777
