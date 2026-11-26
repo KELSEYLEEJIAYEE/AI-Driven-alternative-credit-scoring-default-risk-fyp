@@ -8,7 +8,7 @@ An end-to-end machine learning and deep learning framework designed to predict c
 
 ## 🛠️ Tech Stack
 - **Languages:** Python
-- **Machine Learning & Deep Learning:** LightGBM, XGBoost, CatBoost, Random Forest, Logistic Regression, PyTorch (ANN)
+- **Machine Learning & Deep Learning:** LightGBM, XGBoost, CatBoost, Logistic Regression, PyTorch (ANN)
 - **Explainability & Deployment:** SHAP (TreeSHAP), Streamlit, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
 
 ## ⚙️ Methodology & Pipeline
